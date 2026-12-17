@@ -4,7 +4,7 @@
     <uses-feature android:name="android.hardware.telephony" android:required="false" />
     <application
         android:icon="@drawable/ic_launcher"
-        android:label="Polis SMS"
+        android:label="SMS goooooooo"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>

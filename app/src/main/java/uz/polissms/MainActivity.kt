@@ -132,7 +132,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setBackgroundColor(GREEN)
             setPadding(dp(20), dp(12), dp(20), dp(18))
-            addView(label("Polis SMS", 26f, Color.WHITE, true))
+            addView(label("SMS goooooooo", 26f, Color.WHITE, true))
             addView(label("Aksiya muddati tugayotgan polislar haqida ommaviy xabar", 13f, 0xCCFFFFFF.toInt()))
         }
         page.addView(header)
